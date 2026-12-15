@@ -10,7 +10,8 @@ import { templateQuestions } from './templates';
 // Only-you items get questions first, then the highest ranked of the rest, up to this many items.
 export const ITEMS_TO_ASK_ABOUT = 10;
 const CONTEXT_CHARS = 1200;
-const MAX_TOKENS = 1500;
+// Ten items at two questions each, with room to spare, so a reply is rarely cut off.
+const MAX_TOKENS = 3000;
 
 export function pickItemsToAsk(items: KnowledgeItem[]): KnowledgeItem[] {
   const onlyYou = items.filter((item) => item.onlyYou);
