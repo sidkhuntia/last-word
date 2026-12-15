@@ -5,12 +5,14 @@
 const PAGE_INFO = 'pageInfo { hasNextPage endCursor }';
 const USER = '... on AtlassianUser { accountId name }';
 
+// No page owner: Last Word doesn't use it, and on a real site some page owner came back without an accountId,
+// which the schema marks non-null, so selecting it put a NullValueInNonNullableField error on every map.
 export const MY_CONTENT = `query OP($userId: ID!, $since: String!, $after: String) {
   atlassianUserContent(userId: $userId, roles: [CREATED], since: $since, first: 25, after: $after) {
     edges {
       node {
         __typename
-        ... on ConfluencePage { id pageId title webUrl status lastUpdatedAt owner { ${USER} } }
+        ... on ConfluencePage { id pageId title webUrl status lastUpdatedAt }
         ... on ConfluenceBlogPost { id title lastUpdatedAt }
       }
     }

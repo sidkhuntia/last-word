@@ -15,7 +15,6 @@ export interface GraphContent {
   webUrl?: string;
   status?: string;
   lastUpdatedAt?: string;
-  owner?: GraphUser | null;
 }
 
 export interface GraphWorkItem {
