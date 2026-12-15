@@ -13,7 +13,7 @@ importers:
         version: 8.6.0(typescript@7.0.2)
       '@forge/bridge':
         specifier: ^7.5.0
-        version: 7.5.0(@types/react@18.3.33)(react@18.3.1)(typescript@7.0.2)
+        version: 7.5.0(@types/react@18.3.32)(react@18.3.1)(typescript@7.0.2)
       '@forge/kvs':
         specifier: ^2.1.4
         version: 2.1.4(typescript@7.0.2)
@@ -35,7 +35,7 @@ importers:
         version: 26.6.12
       '@types/react':
         specifier: ^18.3.32
-        version: 18.3.33
+        version: 18.3.32
       graphql:
         specifier: ^17.1.0
         version: 17.1.0
@@ -47,7 +47,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
 
 packages:
 
@@ -60,8 +60,8 @@ packages:
   '@atlaskit/adf-schema@57.7.85':
     resolution: {integrity: sha512-FIFDdm1RZ0ANAn62iRO1xmpTDrVcjbQfpbBFSuUaoqyy9551X9ehTNowUV+UZVInSmXKZ5saOnGdQMAYVu6hNg==}
 
-  '@atlaskit/adf-utils@20.9.88':
-    resolution: {integrity: sha512-kj7oxcPJbroXFIDteq85s2nT3Xb76FAc8SErZB8Gi5N0LE+xcRKWEzHE2AI8bLDtU/lQ3qQ4u8AHqTfow2cS0Q==}
+  '@atlaskit/adf-utils@20.9.87':
+    resolution: {integrity: sha512-2TFkGt3z6ZkJau2pfdG4qi4EUNXEE9ZE0pRHvBhCvxIIrEv5hKHwuvVazBO1p2whKXL9yfD+KG3bmaxpQMQuIA==}
 
   '@atlaskit/analytics-next-stable-react-context@1.0.1':
     resolution: {integrity: sha512-iO6+hIp09dF4iAZQarVz3vKY1kM5Ij5CExYcK9jgc2q+OH8nv8n+BPFeJTdzGOGopmbUZn5Opj9pYQvge1Gr4Q==}
@@ -89,8 +89,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/avatar@31.0.8':
-    resolution: {integrity: sha512-Eg+cUDruzuN5wmnnJUFNRFOrgE/yfkEEoZqqyHoiJi6ibFuFzNPkASPbixl/f1j17GurE2vH+GC25ixLtaK7kQ==}
+  '@atlaskit/avatar@31.0.6':
+    resolution: {integrity: sha512-dfDQShFtdfwhv23zlZgZGLpaHzyNYAGDqqr71NJsmefAQrJ+CiH/F0EC8MtKx/1AIoMwIskbnJ/EyaPPcbF6lA==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -130,8 +130,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/comment@14.2.8':
-    resolution: {integrity: sha512-fKjZFBB7KIQXk7PFS677pwyBa6M/W7/SOv3qEPlwlgVbq9R2+/FzzCMyzxoyyO0w/72XS3GhtV1YK4UiN9E/gg==}
+  '@atlaskit/comment@14.2.7':
+    resolution: {integrity: sha512-XvLF54mbaR8/SXQBQtf/D3aWp/e8GuJYx2n4/W+mS4xfmx931iUwhYv8SNNAS3v926nsGKvjvbRE3Kfkt4mHBQ==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -202,13 +202,13 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/icon-lab@7.15.0':
-    resolution: {integrity: sha512-2/H2XFdT1mDnbNAlrLs7NT1VlJVfrGGMTf2dZupPfMrUuHKbpQ1olz1J4GUWtB8rHNnI5TYGLsICAqINcgcCkQ==}
+  '@atlaskit/icon-lab@7.14.0':
+    resolution: {integrity: sha512-1BCLkZRIBqwCAdWK0bih6SPUbq84Qplqp0L+c13GWQLfQ9fGiv+58k6bqlthVbCNVVbSnLUUm1UWUL8weQCdrw==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/icon@38.4.0':
-    resolution: {integrity: sha512-jPMYTKxs7yGc13EUgKO9rLeKpWKa5lroUJOYD/lxfNn3yJzJZ+k9n/Jg9FVOcOVQwNgL6LJStlYGf3HBgDPe1g==}
+  '@atlaskit/icon@38.3.1':
+    resolution: {integrity: sha512-IwbFLODWepn4taJDmHA/MwrTOHwzlTT39ITSf+ZgrdLoC5pc338Jw+u+IP8rATyQ67CKK3P1iieqXqImH/xNrw==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -247,13 +247,13 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/lozenge@17.0.14':
-    resolution: {integrity: sha512-DU8V3VKnrROh/dWLcFArDiop9Dm4MIB4714oo9VMBkpf0d2HRE+h8RwnTTvayCOUnYaazvO28UDqRmHx6eaVSg==}
+  '@atlaskit/lozenge@17.0.13':
+    resolution: {integrity: sha512-kRTyfjQebWY3JBfoNrOs9776X+rcXqkJ8rs9kqJ+JP83CD2r9VteD1mHeCJnkodJymtOEhq7L5u5Or9Lt5XEJw==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/menu@11.2.1':
-    resolution: {integrity: sha512-xGTsEF1YXGg7vnzFJgJu5TyICuV008JTabTBqaC0trfCeDJLpNX6P3Hp2WAuzrN+NL2UCLrZ2zI2OejxP+FJuA==}
+  '@atlaskit/menu@11.2.0':
+    resolution: {integrity: sha512-uX3nsZ07F06sMH4pkob/sTCpE3C4AYJBT4X6XuFaxRpOBvTl3IoE+flzw+4PH1OdQiUGXqHTEkjxFAZGDVcVqg==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
@@ -263,13 +263,13 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/motion@10.0.6':
-    resolution: {integrity: sha512-Vxck2QiHF2YsotUM3s+jmrxuHUDpg2ZUzvyzqiJqdrT2xXZUjisGH1NGyEgMwEcW/WVzSYY70CNxmBymKWD36Q==}
+  '@atlaskit/motion@10.0.4':
+    resolution: {integrity: sha512-jkrgpBYbEfxNNWjc600S7kBJIQhnXWebo4HeOsfZCkBGzDUF94zCLXLtAy3vHZOt4Nm8F45zvV3RAOMdBrHxLQ==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/navigation-system@12.2.6':
-    resolution: {integrity: sha512-M17ttd7jkOCLFgs708vHj4/RnUqrRoAZScLy9uSqKwaDLSBdQ8g8GhhfbxHkkwJ6rX/qqZdfFRqpwthst60++A==}
+  '@atlaskit/navigation-system@12.2.5':
+    resolution: {integrity: sha512-Jgqy8W3ijLFZ8DfnJuoNUL4auDFupNfEWtPOoWAqPRMMXXqrdsa0zscB6dKzz+W5Ut1cE9ZmdE1hKVaLjRoscQ==}
     peerDependencies:
       react: ^18.2.0
       react-dom: ^18.2.0
@@ -899,36 +899,42 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-arm64-musl@1.4.0':
     resolution: {integrity: sha512-m82cq/8eVjEwNHiqY50PWlMUH7H41PJVuj4B5i6oHjRLvst5uelqfE4ssd+pOcRW0bFn4cyzZ50gXimZghlwSg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@rolldown/binding-linux-ppc64-gnu@1.4.0':
     resolution: {integrity: sha512-PE0c4F0YSFEu8Ce0QnCoI63gtFQqT2WrJM2PGN3lcR0iXL6CNLMx9h2NrGf4nOWurIvjKBUx8SJ0ol11jNvj+Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-s390x-gnu@1.4.0':
     resolution: {integrity: sha512-dZdyz6Jopus+HPoGUnFu+y2zJoBdueWw+WV1B3nOaKi//sUnxp6gjLNYlb/srfPnFR/aSX4n3JbdhclzZgDRDA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-x64-gnu@1.4.0':
     resolution: {integrity: sha512-ORhO42q6+vHmpu9jns2WB3WoBYGLJLJYqtFJLRow0J+WqdGls0W6WTfYIPS6U0/j4JRzkcdH/KEAi1Pa83mcjQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-x64-musl@1.4.0':
     resolution: {integrity: sha512-7vfFdVAExGFf2Kh9RDJKtID/M/p/BDohXjWXHonANmFu+cPgYqpTFjsm7KgBkKnBo1LYcz4yTn1QISl+W9GGzw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@rolldown/binding-openharmony-arm64@1.4.0':
     resolution: {integrity: sha512-xR9cPk5OrPYlvVfbnI9VdomeeGweeuVAlcZ+KepplkhRkmG3+ySWW7tAvdPCfH0qXprZUSYUrK5zeGH8/YsyEw==}
@@ -1020,8 +1026,8 @@ packages:
     peerDependencies:
       '@types/react': '*'
 
-  '@types/react@18.3.33':
-    resolution: {integrity: sha512-+Ytb0uX6HEePdv//VP1wwFa2HmJQRJ3avEI6afVUcnpgBDPw25+7nFJMov3sVDqBigSPz+RaPRNrAqYKeAFXDw==}
+  '@types/react@18.3.32':
+    resolution: {integrity: sha512-hKTeN+STHjfr2eS1uLImPsGpmIQD5SD8DUTQ+14zSne5CTwRpYh25ggOKG/pFIs2r0JmNYrSv4ZqIL07ipSvOA==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -1449,24 +1455,28 @@ packages:
     engines: {node: '>= 12.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   lightningcss-linux-arm64-musl@1.33.0:
     resolution: {integrity: sha512-yiO5ROMuYQgXbC60yjZU5CYSFZGKXL0HFATXt9mHJn1+zW55oCtMI9NfcVhYLMFDL7gV7oBPon/EmMMGg2OvtQ==}
     engines: {node: '>= 12.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   lightningcss-linux-x64-gnu@1.33.0:
     resolution: {integrity: sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg==}
     engines: {node: '>= 12.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   lightningcss-linux-x64-musl@1.33.0:
     resolution: {integrity: sha512-RYiYbkokw0trfKqqzfF55lginwEPrD3OJDfTuJzFs1MK6iFnDenaz1fqLLtX4ITG3OktJQXOeTaw1awrBAlZPw==}
     engines: {node: '>= 12.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   lightningcss-win32-arm64-msvc@1.33.0:
     resolution: {integrity: sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA==}
@@ -1487,8 +1497,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkify-it@5.0.4:
-    resolution: {integrity: sha512-LQa75vMl41qm+x6IfNJ36KR9eQwd+aKPJXe7CD1o2OWJvcWdSgN82g6uIO9JA4Z0z6jn5OLe70tcWUP/5OaLlg==}
+  linkify-it@5.0.3:
+    resolution: {integrity: sha512-SqbqjP5jI0SBtGjubuimbFrBKMGhYLBRz38M3DnLHmfj+QMveMxqpEOt2KiynK0SK6XBa/ywnr4nEP9HBuAa9g==}
 
   lodash@4.18.1:
     resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
@@ -1866,8 +1876,8 @@ packages:
     resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
     hasBin: true
 
-  vite@8.4.3:
-    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
+  vite@8.4.2:
+    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1995,7 +2005,7 @@ snapshots:
       '@atlaskit/tmp-editor-statsig': 147.1.0(react@18.3.1)
       '@babel/runtime': 7.29.19
       css-color-names: 0.0.4
-      linkify-it: 5.0.4
+      linkify-it: 5.0.3
       memoize-one: 6.0.0
     transitivePeerDependencies:
       - react
@@ -2009,12 +2019,12 @@ snapshots:
       '@atlaskit/tmp-editor-statsig': 303.0.0(react@18.3.1)
       '@babel/runtime': 7.29.19
       css-color-names: 0.0.4
-      linkify-it: 5.0.4
+      linkify-it: 5.0.3
       memoize-one: 6.0.0
     transitivePeerDependencies:
       - react
 
-  '@atlaskit/adf-utils@20.9.88(react@18.3.1)':
+  '@atlaskit/adf-utils@20.9.87(react@18.3.1)':
     dependencies:
       '@atlaskit/adf-schema': 57.7.85(react@18.3.1)
       '@atlaskit/editor-prosemirror': 9.1.0
@@ -2063,16 +2073,16 @@ snapshots:
       '@babel/runtime': 7.29.19
       react: 18.3.1
 
-  '@atlaskit/avatar@31.0.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/avatar@31.0.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/platform-feature-experiments': 0.3.2(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/popup': 11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/popup': 11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2083,9 +2093,9 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/badge@22.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/badge@22.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2096,10 +2106,10 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/banner@15.3.5(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/banner@15.3.5(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/css': 1.1.10(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2125,17 +2135,17 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/breadcrumbs@17.8.10(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/breadcrumbs@17.8.10(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/browser-apis': 1.2.0(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
-      '@atlaskit/dropdown-menu': 22.2.14(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/dropdown-menu': 22.2.14(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/skeleton': 4.4.5(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -2153,16 +2163,16 @@ snapshots:
       '@babel/runtime': 7.29.19
       react: 18.3.1
 
-  '@atlaskit/button@25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/button@25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/focus-ring': 6.0.0(@types/react@18.3.33)(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/focus-ring': 6.0.0(@types/react@18.3.32)(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/interaction-context': 4.3.1(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
       '@atlaskit/theme': 28.2.6(react@18.3.1)
@@ -2171,24 +2181,24 @@ snapshots:
       '@atlaskit/visually-hidden': 4.4.0(react@18.3.1)
       '@babel/runtime': 7.29.19
       '@compiled/react': 2.0.0(react@18.3.1)
-      '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
+      '@emotion/react': 11.14.0(@types/react@18.3.32)(react@18.3.1)
       react: 18.3.1
     transitivePeerDependencies:
       - '@types/react'
       - react-dom
       - supports-color
 
-  '@atlaskit/calendar@19.6.4(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/calendar@19.6.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/heading': 8.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/locale': 5.5.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/heading': 8.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/locale': 5.5.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2200,15 +2210,15 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/comment@14.2.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/comment@14.2.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/lozenge': 17.0.14(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/lozenge': 17.0.13(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
       '@compiled/react': 2.0.0(react@18.3.1)
@@ -2227,22 +2237,22 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/datetime-picker@19.5.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/datetime-picker@19.5.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/calendar': 19.6.4(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/calendar': 19.6.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
-      '@atlaskit/locale': 5.5.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/locale': 5.5.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
       '@atlaskit/popper': 9.4.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
-      '@atlaskit/react-select': 4.13.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/select': 23.3.9(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/react-select': 4.13.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/select': 23.3.9(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/top-layer': 8.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2254,17 +2264,17 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/dropdown-menu@22.2.14(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/dropdown-menu@22.2.14(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
-      '@atlaskit/menu': 11.2.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/menu': 11.2.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/popup': 11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/popup': 11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
       '@atlaskit/theme': 28.2.6(react@18.3.1)
@@ -2280,13 +2290,13 @@ snapshots:
       - '@types/react'
       - supports-color
 
-  '@atlaskit/ds-lib@2.7.0(@types/react@18.3.33)(react@18.3.1)':
+  '@atlaskit/ds-lib@2.7.0(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
       '@atlaskit/platform-feature-flags': 0.3.0
       '@babel/runtime': 7.29.19
       bind-event-listener: 3.0.0
       react: 18.3.1
-      react-uid: 2.4.0(@types/react@18.3.33)(react@18.3.1)
+      react-uid: 2.4.0(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
 
@@ -2297,15 +2307,15 @@ snapshots:
       react: 18.3.1
       tiny-invariant: 1.3.3
 
-  '@atlaskit/dynamic-table@19.3.11(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/dynamic-table@19.3.11(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/pagination': 17.3.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-migration': 3.5.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/pagination': 17.3.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-migration': 3.5.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -2372,53 +2382,53 @@ snapshots:
       '@babel/runtime': 7.29.19
       hash-wasm: 4.13.0
 
-  '@atlaskit/focus-ring@6.0.0(@types/react@18.3.33)(react@18.3.1)':
+  '@atlaskit/focus-ring@6.0.0(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
-      '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
+      '@emotion/react': 11.14.0(@types/react@18.3.32)(react@18.3.1)
       react: 18.3.1
     transitivePeerDependencies:
       - '@types/react'
       - supports-color
 
-  '@atlaskit/forge-react-types@2.20.1(@types/react@18.3.33)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/forge-react-types@2.20.1(@types/react@18.3.32)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/adf-schema': 57.7.85(react@18.3.1)
-      '@atlaskit/banner': 15.3.5(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/banner': 15.3.5(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/blanket': 16.4.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/breadcrumbs': 17.8.10(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/comment': 14.2.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/datetime-picker': 19.5.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/dynamic-table': 19.3.11(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/form': 18.3.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/inline-edit': 16.7.2(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/modal-dialog': 17.5.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/navigation-system': 12.2.6(@types/react@18.3.33)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/object': 2.3.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/pagination': 17.3.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/popup': 11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/breadcrumbs': 17.8.10(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/comment': 14.2.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/datetime-picker': 19.5.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/dynamic-table': 19.3.11(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/form': 18.3.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/inline-edit': 16.7.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/modal-dialog': 17.5.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/navigation-system': 12.2.5(@types/react@18.3.32)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/object': 2.3.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/pagination': 17.3.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/popup': 11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/progress-bar': 5.3.7(react@18.3.1)
-      '@atlaskit/progress-tracker': 11.4.5(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/progress-tracker': 11.4.5(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/radio': 10.2.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/section-message': 10.3.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/select': 23.3.9(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/section-message': 10.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/select': 23.3.9(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/skeleton': 4.4.5(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
-      '@atlaskit/tabs': 21.3.2(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/tag': 17.3.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/tabs': 21.3.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/tag': 17.3.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tag-group': 13.4.3(react@18.3.1)
-      '@atlaskit/textarea': 11.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/textarea': 11.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/textfield': 11.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tile': 5.0.0(react@18.3.1)
-      '@atlaskit/toggle': 17.3.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/toggle': 17.3.8(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/tooltip': 24.4.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@babel/runtime': 7.29.19
-      '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
+      '@emotion/react': 11.14.0(@types/react@18.3.32)(react@18.3.1)
       '@emotion/serialize': 1.3.3
       react: 18.3.1
     transitivePeerDependencies:
@@ -2428,15 +2438,15 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/form@18.3.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/form@18.3.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/heading': 8.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/heading': 8.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/visually-hidden': 4.4.0(react@18.3.1)
@@ -2451,9 +2461,9 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/heading@8.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/heading@8.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2464,16 +2474,16 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/icon-lab@7.15.0(react@18.3.1)':
+  '@atlaskit/icon-lab@7.14.0(react@18.3.1)':
     dependencies:
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@babel/runtime': 7.29.19
       react: 18.3.1
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/icon@38.4.0(react@18.3.1)':
+  '@atlaskit/icon@38.3.1(react@18.3.1)':
     dependencies:
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tile': 5.0.0(react@18.3.1)
@@ -2502,17 +2512,17 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/inline-edit@16.7.2(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/inline-edit@16.7.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
-      '@atlaskit/form': 18.3.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/form': 18.3.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/inline-dialog': 20.3.12(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/popup': 11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/popup': 11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/textfield': 11.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -2539,11 +2549,11 @@ snapshots:
       react: 18.3.1
       tiny-invariant: 1.3.3
 
-  '@atlaskit/link@5.1.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/link@5.1.8(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2554,11 +2564,11 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/locale@5.5.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/locale@5.5.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/react-select': 4.13.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/select': 23.3.9(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/react-select': 4.13.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/select': 23.3.9(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@babel/runtime': 7.29.19
       react: 18.3.1
     transitivePeerDependencies:
@@ -2580,17 +2590,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/lozenge@17.0.14(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/lozenge@17.0.13(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/badge': 22.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/badge': 22.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/popup': 11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/popup': 11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -2602,13 +2612,13 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/menu@11.2.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/menu@11.2.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/app-provider': 8.3.0(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/interaction-context': 4.3.1(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2619,19 +2629,19 @@ snapshots:
       - '@types/react'
       - supports-color
 
-  '@atlaskit/modal-dialog@17.5.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/modal-dialog@17.5.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/blanket': 16.4.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
       '@atlaskit/portal': 7.1.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/theme': 28.2.6(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -2641,14 +2651,14 @@ snapshots:
       bind-event-listener: 3.0.0
       raf-schd: 4.0.3
       react: 18.3.1
-      react-focus-lock: 2.13.7(@types/react@18.3.33)(react@18.3.1)
+      react-focus-lock: 2.13.7(@types/react@18.3.32)(react@18.3.1)
       react-scrolllock: 5.0.1(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - react-dom
       - supports-color
 
-  '@atlaskit/motion@10.0.6(react@18.3.1)':
+  '@atlaskit/motion@10.0.4(react@18.3.1)':
     dependencies:
       '@atlaskit/browser-apis': 1.2.0(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
@@ -2663,23 +2673,23 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/navigation-system@12.2.6(@types/react@18.3.33)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/navigation-system@12.2.5(@types/react@18.3.32)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/avatar': 31.0.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/avatar': 31.0.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
       '@atlaskit/logo': 23.4.1(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/popup': 11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/popup': 11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/pragmatic-drag-and-drop': 4.0.1
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
-      '@atlaskit/side-nav-items': 2.9.0(@types/react@18.3.33)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/side-nav-items': 2.9.0(@types/react@18.3.32)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/tooltip': 24.4.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/top-layer': 8.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -2697,12 +2707,12 @@ snapshots:
       - prop-types
       - supports-color
 
-  '@atlaskit/object@2.3.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/object@2.3.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/css': 1.1.10(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/icon-lab': 7.15.0(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/icon-lab': 7.14.0(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tile': 5.0.0(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -2715,14 +2725,14 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/pagination@17.3.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/pagination@17.3.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/visually-hidden': 4.4.0(react@18.3.1)
@@ -2782,16 +2792,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/popup@11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/popup@11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
       '@atlaskit/popper': 9.4.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/portal': 7.1.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/top-layer': 8.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -2830,7 +2840,7 @@ snapshots:
       '@babel/runtime': 7.29.19
       css-box-model: 1.2.1
 
-  '@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-migration@3.5.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-migration@3.5.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.1
       '@atlaskit/pragmatic-drag-and-drop-hitbox': 3.0.0
@@ -2838,7 +2848,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
-      '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
+      '@emotion/react': 11.14.0(@types/react@18.3.32)(react@18.3.1)
       bind-event-listener: 3.0.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -2865,7 +2875,7 @@ snapshots:
       bind-event-listener: 3.0.0
       raf-schd: 4.0.3
 
-  '@atlaskit/primitives@23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/primitives@23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/app-provider': 8.3.0(react@18.3.1)
@@ -2878,7 +2888,7 @@ snapshots:
       '@atlaskit/visually-hidden': 4.4.0(react@18.3.1)
       '@babel/runtime': 7.29.19
       '@compiled/react': 2.0.0(react@18.3.1)
-      '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
+      '@emotion/react': 11.14.0(@types/react@18.3.32)(react@18.3.1)
       '@emotion/serialize': 1.3.3
       bind-event-listener: 3.0.0
       react: 18.3.1
@@ -2899,10 +2909,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/progress-tracker@11.4.5(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/progress-tracker@11.4.5(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/css': 1.1.10(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2936,18 +2946,18 @@ snapshots:
     transitivePeerDependencies:
       - react
 
-  '@atlaskit/react-select@4.13.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/react-select@4.13.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/browser-apis': 1.2.0(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
-      '@atlaskit/tag': 17.3.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/tag': 17.3.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/top-layer': 8.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -2957,7 +2967,7 @@ snapshots:
       memoize-one: 6.0.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
-      use-isomorphic-layout-effect: 1.2.1(@types/react@18.3.33)(react@18.3.1)
+      use-isomorphic-layout-effect: 1.2.1(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - supports-color
@@ -2993,15 +3003,15 @@ snapshots:
       react: 18.3.1
       uuid: 11.1.1
 
-  '@atlaskit/section-message@10.3.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/section-message@10.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
-      '@atlaskit/heading': 8.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/link': 5.1.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/heading': 8.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/link': 5.1.8(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -3011,17 +3021,17 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/select@23.3.9(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/select@23.3.9(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
       '@atlaskit/popper': 9.4.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
-      '@atlaskit/react-select': 4.13.7(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/react-select': 4.13.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/theme': 28.2.6(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@atlaskit/top-layer': 8.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -3032,29 +3042,29 @@ snapshots:
       bind-event-listener: 3.0.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
-      react-focus-lock: 2.13.7(@types/react@18.3.33)(react@18.3.1)
+      react-focus-lock: 2.13.7(@types/react@18.3.32)(react@18.3.1)
       shallow-equal: 3.1.0
     transitivePeerDependencies:
       - '@types/react'
       - supports-color
 
-  '@atlaskit/side-nav-items@2.9.0(@types/react@18.3.33)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/side-nav-items@2.9.0(@types/react@18.3.32)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/avatar': 31.0.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/button': 25.8.6(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/avatar': 31.0.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/button': 25.8.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/heading': 8.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/heading': 8.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
       '@atlaskit/platform-feature-flags-react': 1.2.0(prop-types@15.8.1)(react@18.3.1)
-      '@atlaskit/popup': 11.1.3(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/popup': 11.1.3(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/pragmatic-drag-and-drop': 4.0.1
       '@atlaskit/pragmatic-drag-and-drop-hitbox': 3.0.0
       '@atlaskit/pragmatic-drag-and-drop-react-drop-indicator': 4.3.0(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/skeleton': 4.4.5(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -3093,12 +3103,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/tabs@21.3.2(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/tabs@21.3.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -3111,7 +3121,7 @@ snapshots:
 
   '@atlaskit/tag-group@13.4.3(react@18.3.1)':
     dependencies:
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -3120,21 +3130,21 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/tag@17.3.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/tag@17.3.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/avatar': 31.0.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/avatar': 31.0.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
-      '@atlaskit/link': 5.1.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/lozenge': 17.0.14(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
+      '@atlaskit/link': 5.1.8(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/lozenge': 17.0.13(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
-      '@atlaskit/teams-avatar': 4.3.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/teams-avatar': 4.3.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
       '@compiled/react': 2.0.0(react@18.3.1)
@@ -3144,12 +3154,12 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/teams-avatar@4.3.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/teams-avatar@4.3.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@atlaskit/avatar': 31.0.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/avatar': 31.0.6(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
       '@babel/runtime': 7.29.19
@@ -3160,11 +3170,11 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/textarea@11.0.1(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/textarea@11.0.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/theme': 28.2.6(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -3227,14 +3237,14 @@ snapshots:
       '@babel/runtime': 7.29.19
       react: 18.3.1
 
-  '@atlaskit/toggle@17.3.8(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@atlaskit/toggle@17.3.8(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/css': 1.1.10(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
-      '@atlaskit/icon': 38.4.0(react@18.3.1)
+      '@atlaskit/icon': 38.3.1(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
-      '@atlaskit/primitives': 23.0.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@atlaskit/primitives': 23.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@18.3.1)
       '@atlaskit/spinner': 20.4.5(react@18.3.1)
       '@atlaskit/tokens': 20.15.1(react@18.3.1)
@@ -3248,9 +3258,9 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/tokens@1.61.0(@types/react@18.3.33)(react@18.3.1)':
+  '@atlaskit/tokens@1.61.0(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
-      '@atlaskit/ds-lib': 2.7.0(@types/react@18.3.33)(react@18.3.1)
+      '@atlaskit/ds-lib': 2.7.0(@types/react@18.3.32)(react@18.3.1)
       '@atlaskit/platform-feature-flags': 0.3.0
       '@babel/runtime': 7.29.19
       '@babel/traverse': 7.29.18
@@ -3279,7 +3289,7 @@ snapshots:
       '@atlaskit/analytics-next': 12.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@18.3.1)
       '@atlaskit/layering': 6.1.1(react@18.3.1)
-      '@atlaskit/motion': 10.0.6(react@18.3.1)
+      '@atlaskit/motion': 10.0.4(react@18.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@18.3.1)
       '@atlaskit/popper': 9.4.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@atlaskit/portal': 7.1.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -3415,7 +3425,7 @@ snapshots:
 
   '@emotion/memoize@0.9.0': {}
 
-  '@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1)':
+  '@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
       '@babel/runtime': 7.29.19
       '@emotion/babel-plugin': 11.13.5
@@ -3427,7 +3437,7 @@ snapshots:
       hoist-non-react-statics: 3.3.2
       react: 18.3.1
     optionalDependencies:
-      '@types/react': 18.3.33
+      '@types/react': 18.3.32
     transitivePeerDependencies:
       - supports-color
 
@@ -3557,10 +3567,10 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-  '@forge/bridge@7.5.0(@types/react@18.3.33)(react@18.3.1)(typescript@7.0.2)':
+  '@forge/bridge@7.5.0(@types/react@18.3.32)(react@18.3.1)(typescript@7.0.2)':
     dependencies:
       '@atlaskit/adf-schema': 56.7.3(react@18.3.1)
-      '@atlaskit/tokens': 1.61.0(@types/react@18.3.33)(react@18.3.1)
+      '@atlaskit/tokens': 1.61.0(@types/react@18.3.32)(react@18.3.1)
       '@forge/egress': 3.0.2(typescript@7.0.2)
       '@forge/i18n': 1.0.2(typescript@7.0.2)
       '@forge/manifest': 13.10.0(typescript@7.0.2)
@@ -3602,7 +3612,7 @@ snapshots:
       '@forge/i18n': 1.0.2(typescript@7.0.2)
       '@sentry/node': 7.106.0
       ajv: 8.20.0
-      ajv-formats: 2.1.1(ajv@8.20.0)
+      ajv-formats: 2.1.1
       cheerio: 1.2.0
       glob: 13.0.7
       lodash: 4.18.1
@@ -3614,13 +3624,13 @@ snapshots:
   '@forge/react@12.6.1(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(typescript@7.0.2)':
     dependencies:
       '@atlaskit/adf-schema': 56.7.3(react@18.3.1)
-      '@atlaskit/adf-utils': 20.9.88(react@18.3.1)
-      '@atlaskit/forge-react-types': 2.20.1(@types/react@18.3.33)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@forge/bridge': 7.5.0(@types/react@18.3.33)(react@18.3.1)(typescript@7.0.2)
+      '@atlaskit/adf-utils': 20.9.87(react@18.3.1)
+      '@atlaskit/forge-react-types': 2.20.1(@types/react@18.3.32)(prop-types@15.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@forge/bridge': 7.5.0(@types/react@18.3.32)(react@18.3.1)(typescript@7.0.2)
       '@forge/egress': 3.0.2(typescript@7.0.2)
       '@forge/i18n': 1.0.2(typescript@7.0.2)
-      '@types/react': 18.3.33
-      '@types/react-reconciler': 0.28.9(@types/react@18.3.33)
+      '@types/react': 18.3.32
+      '@types/react-reconciler': 0.28.9(@types/react@18.3.32)
       lodash: 4.18.1
       react: 18.3.1
       react-hook-form: 7.65.0(react@18.3.1)
@@ -3775,11 +3785,11 @@ snapshots:
 
   '@types/prop-types@15.7.15': {}
 
-  '@types/react-reconciler@0.28.9(@types/react@18.3.33)':
+  '@types/react-reconciler@0.28.9(@types/react@18.3.32)':
     dependencies:
-      '@types/react': 18.3.33
+      '@types/react': 18.3.32
 
-  '@types/react@18.3.33':
+  '@types/react@18.3.32':
     dependencies:
       '@types/prop-types': 15.7.15
       csstype: 3.2.4
@@ -3844,19 +3854,19 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitest/mocker@5.1.2(vite@8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))':
+  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)
+      vite: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)
 
   '@vitest/spy@5.1.2': {}
 
-  ajv-formats@2.1.1(ajv@8.20.0):
-    optionalDependencies:
+  ajv-formats@2.1.1:
+    dependencies:
       ajv: 8.20.0
 
   ajv@8.20.0:
@@ -4167,7 +4177,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkify-it@5.0.4:
+  linkify-it@5.0.3:
     dependencies:
       uc.micro: 2.1.0
 
@@ -4187,7 +4197,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
-      linkify-it: 5.0.4
+      linkify-it: 5.0.3
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 2.1.0
@@ -4371,17 +4381,17 @@ snapshots:
 
   react-fast-compare@3.2.4: {}
 
-  react-focus-lock@2.13.7(@types/react@18.3.33)(react@18.3.1):
+  react-focus-lock@2.13.7(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       '@babel/runtime': 7.29.19
       focus-lock: 1.3.6
       prop-types: 15.8.1
       react: 18.3.1
       react-clientside-effect: 1.2.8(react@18.3.1)
-      use-callback-ref: 1.3.3(@types/react@18.3.33)(react@18.3.1)
-      use-sidecar: 1.1.3(@types/react@18.3.33)(react@18.3.1)
+      use-callback-ref: 1.3.3(@types/react@18.3.32)(react@18.3.1)
+      use-sidecar: 1.1.3(@types/react@18.3.32)(react@18.3.1)
     optionalDependencies:
-      '@types/react': 18.3.33
+      '@types/react': 18.3.32
 
   react-hook-form@7.65.0(react@18.3.1):
     dependencies:
@@ -4428,12 +4438,12 @@ snapshots:
       react-shallow-renderer: 16.15.0(react@18.3.1)
       scheduler: 0.23.2
 
-  react-uid@2.4.0(@types/react@18.3.33)(react@18.3.1):
+  react-uid@2.4.0(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       react: 18.3.1
       tslib: 2.9.1
     optionalDependencies:
-      '@types/react': 18.3.33
+      '@types/react': 18.3.32
 
   react@18.3.1:
     dependencies:
@@ -4542,34 +4552,34 @@ snapshots:
 
   undici@7.30.5: {}
 
-  use-callback-ref@1.3.3(@types/react@18.3.33)(react@18.3.1):
+  use-callback-ref@1.3.3(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       react: 18.3.1
       tslib: 2.9.1
     optionalDependencies:
-      '@types/react': 18.3.33
+      '@types/react': 18.3.32
 
-  use-isomorphic-layout-effect@1.2.1(@types/react@18.3.33)(react@18.3.1):
+  use-isomorphic-layout-effect@1.2.1(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       react: 18.3.1
     optionalDependencies:
-      '@types/react': 18.3.33
+      '@types/react': 18.3.32
 
   use-memo-one@1.1.3(react@18.3.1):
     dependencies:
       react: 18.3.1
 
-  use-sidecar@1.1.3(@types/react@18.3.33)(react@18.3.1):
+  use-sidecar@1.1.3(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       detect-node-es: 1.1.0
       react: 18.3.1
       tslib: 2.9.1
     optionalDependencies:
-      '@types/react': 18.3.33
+      '@types/react': 18.3.32
 
   uuid@11.1.1: {}
 
-  vite@8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1):
+  vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4584,10 +4594,10 @@ snapshots:
       tsx: 4.23.16
       yaml: 2.9.1
 
-  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)):
+  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
+      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -4598,7 +4608,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)
+      vite: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
