@@ -1,0 +1,8 @@
+node_modules/
+.forge/
+.env*
+!.env.seed.example
+coverage/
+scripts/.seed-map.json
+scripts/twg-schema.graphql
+.DS_Store

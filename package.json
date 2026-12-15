@@ -1,0 +1,31 @@
+{
+  "name": "last-word",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds the work only one person knows, interviews them in Rovo before they leave, and turns the answers into handover pages.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "forge lint",
+    "seed": "tsx scripts/seed.ts",
+    "twg:schema": "tsx scripts/twg-schema.ts",
+    "twg:check": "tsx scripts/twg-check.ts"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/kvs": "^2.1.4",
+    "@forge/llm": "^1.1.1",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^18.3.32",
+    "graphql": "^17.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
