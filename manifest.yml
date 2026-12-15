@@ -10,7 +10,9 @@ modules:
   rovo:agent:
     - key: last-word-agent
       name: Last Word
-      description: Interviews you before you leave or go on long leave, so what only you know ends up in a handover page. Also answers questions from whoever takes over.
+      description: Interviews you before you leave or go on long leave, so what only
+        you know ends up in a handover page. Also answers questions from whoever
+        takes over.
       prompt: resource:agent-prompt;agent.txt
       conversationStarters:
         - Start my handover interview
@@ -30,7 +32,9 @@ modules:
       name: get_next_questions
       function: next-questions-fn
       actionVerb: GET
-      description: Returns the next unanswered handover questions for the current user, with the item each one is about and how many only-you items are still not covered.
+      description: Returns the next unanswered handover questions for the current
+        user, with the item each one is about and how many only-you items are
+        still not covered.
       inputs:
         count:
           title: Number of questions
@@ -41,24 +45,31 @@ modules:
       name: save_answers
       function: save-answers-fn
       actionVerb: UPDATE
-      description: Saves the user's answers to handover questions. Only send answers the user actually gave, in their own words. Send a skip only when the user says to skip.
+      description: Saves the user's answers to handover questions. Only send answers
+        the user actually gave, in their own words. Send a skip only when the
+        user says to skip.
       inputs:
         answers:
           title: Answers
           type: string
           required: true
-          description: 'JSON list, for example [{"questionId":"...","answer":"the user''s words"},{"questionId":"...","skip":true}]. Use questionId values from get_next_questions.'
+          description: 'JSON list, for example [{"questionId":"...","answer":"the user''s
+            words"},{"questionId":"...","skip":true}]. Use questionId values
+            from get_next_questions.'
     - key: find-handover-notes
       name: find_handover_notes
       function: find-notes-fn
       actionVerb: GET
-      description: Searches published Last Word handover pages the current user can see, for example what a former owner said about a system, page or piece of work.
+      description: Searches published Last Word handover pages the current user can
+        see, for example what a former owner said about a system, page or piece
+        of work.
       inputs:
         query:
           title: What to look for
           type: string
           required: false
-          description: Words to search for, such as a system, page title or work item key. Leave empty to list recent handovers.
+          description: Words to search for, such as a system, page title or work item key.
+            Leave empty to list recent handovers.
   llm:
     - key: last-word-llm
       model:
@@ -107,7 +118,10 @@ app:
   rovo:
     tag: lastword
     description: Capture what only you know before you leave, and find it after
-    keywords: [handover, offboarding, knowledge]
+    keywords:
+      - handover
+      - offboarding
+      - knowledge
   runtime:
     name: nodejs24.x
     memoryMB: 256
@@ -117,5 +131,4 @@ app:
       required: true
     jira:
       required: false
-  # forge register writes the app id here.
-  id: ari:cloud:ecosystem::app/REPLACE_WITH_forge_register
+  id: ari:cloud:ecosystem::app/faffddb6-c871-4fb4-b7ea-d7f11d6cabb4
