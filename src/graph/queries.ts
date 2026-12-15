@@ -11,7 +11,7 @@ export const MY_CONTENT = `query OP($userId: ID!, $since: String!, $after: Strin
       node {
         __typename
         ... on ConfluencePage { id pageId title webUrl status lastUpdatedAt owner { ${USER} } }
-        ... on ConfluenceBlogPost { id title webUrl lastUpdatedAt }
+        ... on ConfluenceBlogPost { id title lastUpdatedAt }
       }
     }
     ${PAGE_INFO}

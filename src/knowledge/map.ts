@@ -2,6 +2,7 @@ import { GraphUnavailableError } from '../clients/graph';
 import { getPageAuthors, searchMyPages } from '../clients/confluence';
 import { searchMyOpenIssues } from '../clients/jira';
 import { readCommenters, readMyAssignedWork, readMyContent, readMyGoals, readPageContributors, type GraphUser } from '../graph/read';
+import { ariTail } from '../shared/ari';
 import { log } from '../shared/log';
 import type { KnowledgeItem, MapSource, Person } from '../shared/types';
 import { rankItems } from './rank';
@@ -40,16 +41,19 @@ async function pagesFromGraph(me: string, gaps: string[]): Promise<Draft[]> {
   pages.sort((a, b) => (b.lastUpdatedAt ?? '').localeCompare(a.lastUpdatedAt ?? ''));
   const lookups = settled(await Promise.allSettled(pages.slice(0, CONTRIBUTOR_LOOKUPS).map((page) => readPageContributors(page.id!))));
   if (lookups.some((lookup) => lookup === undefined)) gaps.push('Some page contributors could not be read, so those pages are not marked as only yours.');
+  if (pages.length > CONTRIBUTOR_LOOKUPS) gaps.push(`Contributors were checked on your ${CONTRIBUTOR_LOOKUPS} most recent pages only.`);
   return pages.map((page, index) => {
     const lookup = lookups[index];
     const people = lookup ? others(lookup.nodes, me) : [];
     const isPage = page.__typename !== 'ConfluenceBlogPost';
+    // Page ARIs end in /page/<id>. Blog posts get no pageId because the page-only endpoints would reject it.
+    const pageId = isPage ? page.pageId || ariTail(page.id!) : undefined;
     return {
       id: page.id!,
       kind: isPage ? 'page' : 'blogpost',
       title: page.title!,
       url: page.webUrl,
-      ref: page.pageId ? { pageId: page.pageId } : undefined,
+      ref: pageId ? { pageId } : undefined,
       updatedAt: page.lastUpdatedAt,
       others: people,
       onlyYou: lookup !== undefined && people.length === 0,
@@ -84,6 +88,8 @@ async function workFromGraph(me: string, gaps: string[]): Promise<Draft[]> {
   if (!complete) gaps.push('You have more assigned work than Last Word reads at once, so some is not listed.');
   const open = nodes.filter((item) => item.id && item.key && !item.resolvedAt);
   const lookups = settled(await Promise.allSettled(open.slice(0, COMMENT_LOOKUPS).map((item) => readCommenters(item.id!))));
+  if (lookups.some((lookup) => lookup === undefined)) gaps.push('Some work item comments could not be read, so those work items are not marked as only yours.');
+  if (open.length > COMMENT_LOOKUPS) gaps.push(`Comments were checked on your ${COMMENT_LOOKUPS} most recent work items only.`);
   return open.map((item, index) => {
     const commenters = lookups[index];
     const people = others([...(commenters ?? []), ...(item.reporter ? [item.reporter] : [])], me);
@@ -95,7 +101,7 @@ async function workFromGraph(me: string, gaps: string[]): Promise<Draft[]> {
       url: item.webUrl,
       ref: { issueKey: item.key, issueId: item.issueId },
       status: item.status?.name,
-      updatedAt: item.dueAt ?? undefined,
+      // No updatedAt: a due date is not activity, and the query has no last-updated field.
       others: people,
       onlyYou: nobodyElseCommented,
       why: nobodyElseCommented ? 'Assigned to you, and nobody else has commented in six months' : 'Assigned to you',

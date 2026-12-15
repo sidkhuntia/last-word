@@ -78,4 +78,47 @@ describe('buildKnowledgeMap', () => {
     expect(map.items.find((i) => i.title === 'Runbook')?.onlyYou).toBe(false);
     expect(map.gaps.join(' ')).toContain('contributors could not be read');
   });
+
+  it('falls back to the page ARI for a missing pageId, and gives blog posts no pageId', async () => {
+    vi.mocked(readMyContent).mockResolvedValue({
+      complete: true,
+      nodes: [
+        { __typename: 'ConfluencePage', id: 'ari:cloud:confluence:c:page/42', title: 'No page id' },
+        { __typename: 'ConfluenceBlogPost', id: 'ari:cloud:confluence:c:blogpost/9', title: 'Update' },
+      ],
+    });
+    const map = await buildKnowledgeMap('me', now);
+    expect(map.items.find((i) => i.title === 'No page id')?.ref).toEqual({ pageId: '42' });
+    expect(map.items.find((i) => i.title === 'Update')?.ref).toBeUndefined();
+  });
+
+  it('says when work item comments could not be read', async () => {
+    vi.mocked(readCommenters).mockRejectedValue(new Error('boom'));
+    const map = await buildKnowledgeMap('me', now);
+    expect(map.items.find((i) => i.title.startsWith('PAY-7'))?.onlyYou).toBe(false);
+    expect(map.gaps.join(' ')).toContain('work item comments could not be read');
+  });
+
+  it('says when only the most recent pages and work items were checked', async () => {
+    vi.mocked(readMyContent).mockResolvedValue({
+      complete: true,
+      nodes: Array.from({ length: 26 }, (_, i) => ({ __typename: 'ConfluencePage', id: `ari:page/${i}`, pageId: `${i}`, title: `Page ${i}` })),
+    });
+    vi.mocked(readMyAssignedWork).mockResolvedValue({
+      complete: true,
+      nodes: Array.from({ length: 21 }, (_, i) => ({ id: `ari:issue/${i}`, issueId: `${i}`, key: `PAY-${i}`, summary: 's' })),
+    });
+    const gaps = (await buildKnowledgeMap('me', now)).gaps.join(' ');
+    expect(gaps).toContain('checked on your 25 most recent pages only');
+    expect(gaps).toContain('checked on your 20 most recent work items only');
+  });
+
+  it('does not give graph work items a date from their due date', async () => {
+    vi.mocked(readMyAssignedWork).mockResolvedValue({
+      complete: true,
+      nodes: [{ id: 'ari:issue/7', issueId: '7', key: 'PAY-7', summary: 'x', dueAt: '2030-01-01T00:00:00Z' }],
+    });
+    const map = await buildKnowledgeMap('me', now);
+    expect(map.items.find((i) => i.title.startsWith('PAY-7'))?.updatedAt).toBeUndefined();
+  });
 });

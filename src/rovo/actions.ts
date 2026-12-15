@@ -22,14 +22,26 @@ export interface FindNotesPayload {
   context?: RovoContext;
 }
 
+// The second argument Forge passes to an action handler.
+export interface InvocationContext {
+  principal?: { accountId?: string };
+  accountId?: string;
+}
+
+// Forge passes the invoking user in more than one place depending on how the action was called (Rovo Chat,
+// Rovo Studio, or an external MCP client), so check each documented location before giving up.
+export function invokingAccountId(payload: { context?: RovoContext }, invocation?: InvocationContext): string | undefined {
+  return payload.context?.accountId || invocation?.principal?.accountId || invocation?.accountId || undefined;
+}
+
 const DEFAULT_BATCH = 3;
 const MAX_BATCH = 5;
 const NO_USER = 'I could not tell who you are. Open Rovo from Confluence and try again.';
 
 // The interview, one small batch at a time. The agent asks these in order and sends the answers back through
 // save_answers, so nothing is lost if the chat is closed halfway.
-export async function getNextQuestionsAction(payload: NextQuestionsPayload): Promise<object | string> {
-  const me = payload.context?.accountId;
+export async function getNextQuestionsAction(payload: NextQuestionsPayload, invocation?: InvocationContext): Promise<object | string> {
+  const me = invokingAccountId(payload, invocation);
   if (!me) return NO_USER;
   try {
     const { handover, summary } = await getHandover(me);
@@ -72,8 +84,8 @@ export function parseAnswerBatch(raw: string | undefined): AnswerInput[] | strin
   return inputs.length > 0 ? inputs : 'None of the answers had a questionId. Use the ids from get_next_questions.';
 }
 
-export async function saveAnswersAction(payload: SaveAnswersPayload): Promise<object | string> {
-  const me = payload.context?.accountId;
+export async function saveAnswersAction(payload: SaveAnswersPayload, invocation?: InvocationContext): Promise<object | string> {
+  const me = invokingAccountId(payload, invocation);
   if (!me) return NO_USER;
   const inputs = parseAnswerBatch(payload.answers);
   if (typeof inputs === 'string') return inputs;

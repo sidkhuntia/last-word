@@ -5,7 +5,7 @@ vi.mock('@forge/kvs', async () => (await import('../fakes/fake-kvs')).kvsModule)
 vi.mock('@forge/api', () => ({ default: {}, route: () => ({}) }));
 vi.mock('../../src/handover/search', () => ({ findHandoverNotes: vi.fn(async () => []) }));
 
-import { getNextQuestionsAction, parseAnswerBatch, saveAnswersAction, findHandoverNotesAction } from '../../src/rovo/actions';
+import { getNextQuestionsAction, invokingAccountId, parseAnswerBatch, saveAnswersAction, findHandoverNotesAction } from '../../src/rovo/actions';
 import { store } from '../fakes/fake-kvs';
 import { handover } from '../fakes/handover';
 
@@ -42,5 +42,22 @@ describe('rovo actions', () => {
 
   it('says plainly when no handover mentions the query', async () => {
     expect(await findHandoverNotesAction({ query: 'billing', context })).toBe('No published handover mentions "billing" that you can see.');
+  });
+
+  it('finds the invoking user in each place Forge may put them', async () => {
+    store.set('handover:me', handover());
+    expect(invokingAccountId({ context }, undefined)).toBe('me');
+    expect(invokingAccountId({}, { principal: { accountId: 'me' } })).toBe('me');
+    expect(invokingAccountId({}, { accountId: 'me' })).toBe('me');
+    expect(await getNextQuestionsAction({}, { principal: { accountId: 'me' } })).toMatchObject({ done: false });
+    expect(await getNextQuestionsAction({}, { accountId: 'me' })).toMatchObject({ done: false });
+    const saved = await saveAnswersAction({ answers: JSON.stringify([{ questionId: 'w1#q1', answer: 'x' }]) }, { principal: { accountId: 'me' } });
+    expect(saved).toMatchObject({ saved: 1 });
+  });
+
+  it('asks the person to open Rovo from Confluence when no user is found', async () => {
+    expect(invokingAccountId({}, {})).toBeUndefined();
+    expect(await getNextQuestionsAction({}, {})).toContain('could not tell who you are');
+    expect(await saveAnswersAction({ answers: '[]' })).toContain('could not tell who you are');
   });
 });

@@ -19,7 +19,8 @@ export function scoreItem(item: Omit<KnowledgeItem, 'score'>, now: Date): number
   score += KIND_WEIGHT[item.kind];
   if (item.updatedAt) {
     const ageDays = (now.getTime() - Date.parse(item.updatedAt)) / DAY_MS;
-    if (Number.isFinite(ageDays)) score += Math.max(0, 20 - Math.floor(ageDays / 9));
+    // Clamped both ways: a date in the future gives a negative age and must not beat the +20 maximum.
+    if (Number.isFinite(ageDays)) score += Math.min(20, Math.max(0, 20 - Math.floor(ageDays / 9)));
   }
   return score;
 }
