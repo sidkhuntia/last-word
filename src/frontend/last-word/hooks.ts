@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { invoke } from '@forge/bridge';
 import type { Result } from '../../shared/errors';
 
@@ -15,18 +15,35 @@ export async function call<T>(name: string, payload?: Record<string, unknown>): 
 
 export function useResolver<T>(name: string) {
   const [state, setState] = useState<{ data?: T; error?: string; loading: boolean }>({ loading: true });
+  // Bumped whenever data is set by hand. A read that started before that is older than what is on screen, so it is dropped.
+  const version = useRef(0);
 
-  const reload = useCallback(async () => {
-    setState((previous) => ({ ...previous, loading: true }));
-    const result = await call<T>(name);
-    setState((previous) => (result.ok ? { data: result.data, loading: false } : { data: previous.data, error: result.error, loading: false }));
-  }, [name]);
+  // A quiet reload (polling, the Refresh button) never touches `loading`, so the page keeps what it shows and
+  // a failed read leaves the last good data alone.
+  const reload = useCallback(
+    async (quiet = false) => {
+      const started = version.current;
+      if (!quiet) setState((previous) => ({ ...previous, loading: true }));
+      const result = await call<T>(name);
+      if (version.current !== started) return;
+      setState((previous) => {
+        if (result.ok) return { data: result.data, loading: false };
+        return quiet ? previous : { data: previous.data, error: result.error, loading: false };
+      });
+    },
+    [name],
+  );
 
   useEffect(() => {
     void reload();
   }, [reload]);
 
-  return { ...state, reload, setData: (data: T) => setState({ data, loading: false }) };
+  const setData = useCallback((data: T) => {
+    version.current += 1;
+    setState({ data, loading: false });
+  }, []);
+
+  return { ...state, reload, setData };
 }
 
 // Runs a mutating resolver on demand and tracks its busy and error state.

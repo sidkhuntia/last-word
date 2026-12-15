@@ -1,9 +1,13 @@
-import type { Handover, HandoverSummary, Question } from '../shared/types';
+import type { Handover, HandoverSummary, KnowledgeItem, Question } from '../shared/types';
 
 // Pure helpers shared by the backend and the UI. Nothing here may import a Forge backend module, because the
 // UI bundle includes this file.
 
 const MAX_ANSWER_CHARS = 4000;
+
+// Same number as ITEMS_TO_ASK_ABOUT in questions/generate.ts, which pulls in Forge backend modules and so can't be
+// imported here. Keep the two in step.
+const ITEMS_PER_PREPARE = 10;
 
 const isOpen = (question: Question) => !question.answer && !question.skipped;
 
@@ -88,4 +92,12 @@ export function applyAnswers(handover: Handover, inputs: AnswerInput[], via: 'ap
   const questions = handover.questions.map((question) => updates.get(question.id) ?? question);
   const status = handover.status === 'published' ? 'published' : saved > 0 ? 'interviewing' : handover.status;
   return { handover: { ...handover, questions, status }, saved, unknown };
+}
+
+// The items the next "Prepare questions" would ask about: items with no questions yet, only-you items first, then
+// the rest in map order, capped like pickItemsToAsk in questions/generate.ts.
+export function itemsToPrepare(handover: Handover): KnowledgeItem[] {
+  const asked = new Set(handover.questions.map((question) => question.itemId));
+  const fresh = handover.items.filter((item) => !asked.has(item.id));
+  return [...fresh.filter((item) => item.onlyYou), ...fresh.filter((item) => !item.onlyYou)].slice(0, ITEMS_PER_PREPARE);
 }

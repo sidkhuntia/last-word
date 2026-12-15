@@ -18,6 +18,21 @@ export interface PublishOutcome {
   notesFailed: number;
 }
 
+// A rehearsal (publish, delete the draft, redo) reuses the same day's title. Confluence answers a duplicate title
+// in a space with a 400, so try " (2)" and " (3)" before giving up.
+const TITLE_ATTEMPTS = 3;
+
+async function createPageWithUniqueTitle(spaceId: string, title: string, storage: string) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await createPage({ spaceId, title: attempt === 1 ? title : `${title} (${attempt})`, storage });
+    } catch (err) {
+      const duplicate = err instanceof LastWordError && err.code === 'http_400';
+      if (!duplicate || attempt >= TITLE_ATTEMPTS) throw err;
+    }
+  }
+}
+
 // Creates the handover page, labels it so successors can search it, then leaves a short note on every source
 // page and work item that got an answer. A failed note doesn't undo the page; it is counted and reported.
 export async function publishHandover(handover: Handover, input: PublishInput, now = new Date()): Promise<PublishOutcome> {
@@ -27,7 +42,7 @@ export async function publishHandover(handover: Handover, input: PublishInput, n
 
   const draft: Handover = { ...handover, successor: input.successor ?? handover.successor };
   const title = `Handover: ${input.leaverName} (${now.toISOString().slice(0, 10)})`;
-  const page = await createPage({ spaceId: input.spaceId, title, storage: renderHandoverPage(draft, input.leaverName, now) });
+  const page = await createPageWithUniqueTitle(input.spaceId, title, renderHandoverPage(draft, input.leaverName, now));
   try {
     await addLabel(page.id, HANDOVER_LABEL);
   } catch {

@@ -6,7 +6,7 @@ Setup before recording: seed the site, create the goal, wait for the graph, map 
 | --- | --- | --- |
 | 0:00 | Slack-style message: "Priya's last day is Friday" | "When someone leaves, most of what they know leaves with them, because it's in pages and tickets nobody else has touched." |
 | 0:15 | Confluence → Apps → Last Word, press Map my work | "Last Word uses the Teamwork Graph to map everything Priya created, owns or is assigned, and checks who else has worked on each item." |
-| 0:35 | Counts appear, red "still only in your head" | "Of these items, nine only Priya has touched. That's the risk." Scroll the table: "Only you" tags vs "Shared". |
+| 0:35 | Counts appear, red "still only in your head" | "Of these items, eight only Priya has touched. That's the risk." Scroll the table: "Only you" tags vs "Shared". |
 | 0:55 | Prepare questions | "For each risky item, Forge LLM reads the page or ticket and asks what only she could answer." Read one question aloud. |
 | 1:15 | Answer two in the app | Show the number drop by one. |
 | 1:40 | Answer in Rovo chat instead | "Or she can just talk it through." Three answers in chat, one follow-up question from the agent, one confirmation. |

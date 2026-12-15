@@ -1,12 +1,14 @@
-import React from 'react';
+import React, { useState } from 'react';
 import ForgeReconciler, { Button, ButtonGroup, Heading, SectionMessage, Spinner, Stack, Text } from '@forge/react';
 import type { HandoverView } from '../../handover/service';
-import { coveredItemIds } from '../../handover/progress';
+import { coveredItemIds, itemsToPrepare } from '../../handover/progress';
+import { DiscardModal } from './DiscardModal';
 import { useAction, useResolver } from './hooks';
 import { Interview } from './Interview';
 import { ItemList } from './ItemList';
 import { Progress } from './Progress';
 import { Publish } from './Publish';
+import { useRovoWatch } from './useRovoWatch';
 
 const Intro = ({ onMap, busy, error }: { onMap: () => void; busy: boolean; error?: string }) => (
   <Stack space="space.200">
@@ -26,7 +28,21 @@ const App = () => {
   const state = useResolver<HandoverView>('getHandover');
   const map = useAction<HandoverView>('mapWork', state.setData);
   const prepare = useAction<HandoverView>('prepareQuestions', state.setData);
-  const discard = useAction<HandoverView>('discard', state.setData);
+  const discard = useAction<HandoverView>('discard', (view) => {
+    setConfirmingDiscard(false);
+    rovoWatch.stop();
+    state.setData(view);
+  });
+  const [confirmingDiscard, setConfirmingDiscard] = useState(false);
+  const [refreshing, setRefreshing] = useState(false);
+  // Answers given in Rovo chat land in the same record, so re-read it quietly (no spinner, no lost typing).
+  const rovoWatch = useRovoWatch(() => state.reload(true));
+
+  const refresh = async () => {
+    setRefreshing(true);
+    await state.reload(true);
+    setRefreshing(false);
+  };
 
   if (!state.data) return state.error ? <SectionMessage appearance="error"><Text>{state.error}</Text></SectionMessage> : <Spinner label="Loading" />;
 
@@ -34,7 +50,8 @@ const App = () => {
   if (!handover || !summary) return <Intro onMap={() => void map.run()} busy={map.busy} error={map.error} />;
 
   const covered = coveredItemIds(handover);
-  const error = map.error ?? prepare.error ?? discard.error;
+  const newItems = itemsToPrepare(handover).length;
+  const error = map.error ?? prepare.error;
 
   return (
     <Stack space="space.300">
@@ -56,8 +73,19 @@ const App = () => {
           </ButtonGroup>
         </Stack>
       ) : handover.published ? null : (
-        <Interview handover={handover} onChanged={state.setData} />
+        <Interview handover={handover} onChanged={state.setData} onRovoOpened={rovoWatch.watch} />
       )}
+
+      {handover.questions.length > 0 && !handover.published && newItems > 0 ? (
+        <Stack space="space.100">
+          <Text>Mapping found items that have no questions yet.</Text>
+          <ButtonGroup label="Prepare new">
+            <Button isDisabled={prepare.busy} onClick={() => void prepare.run()}>
+              {prepare.busy ? 'Writing questions' : `Prepare questions for ${newItems} new ${newItems === 1 ? 'item' : 'items'}`}
+            </Button>
+          </ButtonGroup>
+        </Stack>
+      ) : null}
 
       {handover.questions.some((q) => q.answer) || handover.published ? (
         <Stack space="space.100">
@@ -75,10 +103,20 @@ const App = () => {
         <Button isDisabled={map.busy || Boolean(handover.published)} onClick={() => void map.run()}>
           {map.busy ? 'Mapping' : 'Map again'}
         </Button>
-        <Button appearance="subtle" isDisabled={discard.busy} onClick={() => void discard.run()}>
+        <Button isDisabled={refreshing} onClick={() => void refresh()}>
+          {refreshing ? 'Refreshing' : 'Refresh'}
+        </Button>
+        <Button appearance="subtle" isDisabled={discard.busy} onClick={() => setConfirmingDiscard(true)}>
           Delete my draft
         </Button>
       </ButtonGroup>
+      <DiscardModal
+        open={confirmingDiscard}
+        busy={discard.busy}
+        error={discard.error}
+        onClose={() => setConfirmingDiscard(false)}
+        onConfirm={() => void discard.run()}
+      />
     </Stack>
   );
 };
