@@ -45,8 +45,9 @@ export async function publishHandover(handover: Handover, input: PublishInput, n
   const page = await createPageWithUniqueTitle(input.spaceId, title, renderHandoverPage(draft, input.leaverName, now));
   try {
     await addLabel(page.id, HANDOVER_LABEL);
-  } catch {
-    log('publish_label_failed', {});
+  } catch (err) {
+    // Without the label the successor search can't find this page, so say why in the logs.
+    log('publish_label_failed', { code: err instanceof LastWordError ? err.code : 'unknown' });
   }
 
   let notesAdded = 0;

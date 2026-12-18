@@ -101,6 +101,7 @@ permissions:
     - search:confluence
     - write:comment:confluence
     - write:label:confluence
+    - write:confluence-content
     - read:jira-work
     - write:jira-work
     - read:jira-user
