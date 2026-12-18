@@ -1,107 +1,221 @@
-# Demo recording guide (target 3:30, hard limit 5:00)
+# Demo recording guide (target 3:50, hard limit 5:00)
 
-You record the screen and your voice. Nothing here needs editing tools beyond trimming the ends.
+The video has eight sections. Each section has its own setup (only if it needs one), the actions to perform on screen, and the voice-over with pauses.
+
+Two ways to record, pick one:
+
+- **One take.** Screen recording with your microphone on. Read the voice-over while you click.
+- **Two passes (easier).** Record the screen for each section in silence, following the actions. Then record the voice-over for each section while watching the clip. Each section lists its target length, so the clip and the voice-over end together. Merge them in QuickTime or iMovie.
+
+Pause marks in the voice-over: `[1s]` is a short breath, `[2s]` is a beat to let something on screen land, `[3s]` is when the screen is doing the work (waiting for a result). Speak at a calm pace, about 140 words a minute.
+
+## What was verified
+
+| Check | Result |
+| --- | --- |
+| Marco sees the Last Word agent on `one-atlas-zlvu` (Rovo Home → Agents) | Yes |
+| Marco asks "What did Siddhartha say about payout retries?" | The agent quotes the handover and names the source page |
+| Marco asks "Who do I call when the billing export fails?" | The agent quotes the answer (Dana in finance ops) and names the source page |
+| Marco searches "payout" in the app's **Find a handover** tab | Works (tested on `one-atlas-zlvu`) |
+| MCP from a real client | **Not tested.** Not in the script. |
 
 ## Two sites, on purpose
 
-| Site | Use it for | Why |
+| Site | Used for | Why |
 | --- | --- | --- |
-| `sidkhuntia.atlassian.net` | Mapping, questions, answering, publishing, the in-app "Find a handover" tab | Clean Payments demo data, and the Teamwork Graph map works here. |
-| `one-atlas-zlvu.atlassian.net` | Asking the Last Word agent in Rovo | Only this site has Rovo. It also holds a handover page that was published earlier, so the agent has something to quote. |
+| `sidkhuntia.atlassian.net` | Sections 2 to 6 | Clean Payments demo data. The Teamwork Graph map works here. |
+| `one-atlas-zlvu.atlassian.net` | Section 7 | Only this site has Rovo. It holds a handover page published earlier, so the agent has something to quote. |
 
-Say this out loud once in the video: "Rovo isn't enabled on my own site, so for the agent I switch to a second site where it is." Judges accept it, and it is true.
+## Section 0. One-time setup (30 minutes before)
 
-## Setup (30 minutes before)
+Do these once, in this order.
 
-1. Two browser windows, same Mac: **Window S** signed in as you (siddharthakhuntia@gmail.com), **Window M** in a private window signed in as Marco Rossi (`siddharthakhuntia+marco@gmail.com`, password in `.env.seed` as `TEAMMATE_PASSWORD`). Marco is on both sites.
-2. Window S, site `sidkhuntia`: open Confluence → Apps → Last Word. If a draft exists, press **Delete my draft**, then reload. The first screen must be "Leave nothing only in your head".
-3. Delete any "Handover: Siddhartha Khuntia" page in the LWDEMO space on `sidkhuntia` (space → Pages, trash it) so publishing does not add "(2)" to the title.
-4. Do not press Map my work before recording. The graph can briefly error right after pages are deleted, and a rehearsal run uses up the clean first map.
-5. Window M, site `one-atlas-zlvu`: open `https://home.atlassian.com/o/6d094506-6862-4aa9-8b24-c2d3b63c01d7/agents`, find **Last Word**, press **Chat with Last Word**. Ask it once, off camera: "What did Siddhartha say about payout retries?" If it answers with a quote and a link, you are ready. If Marco cannot see the agent, use Window S for this scene and keep the wording the same.
-6. Screen: 1920x1080 or a 16:9 window, browser zoom 110 to 125%, notifications off (Do Not Disturb), bookmarks bar hidden. Record with QuickTime (File → New Screen Recording) or Cmd+Shift+5, with the microphone on.
-7. Have the answer bank below open on a second screen or printed. Answers are typed live, so keep them short.
+1. **Window S**: your normal browser, signed in as you (siddharthakhuntia@gmail.com).
+2. **Window M**: a private window, signed in as Marco Rossi (`siddharthakhuntia+marco@gmail.com`; the password is `TEAMMATE_PASSWORD` in `.env.seed`). Marco is a member of both sites.
+3. In Window M, open two tabs and leave them ready:
+   - Tab 1: `https://sidkhuntia.atlassian.net/wiki/apps/faffddb6-c871-4fb4-b7ea-d7f11d6cabb4/7b6ca7f9-af04-4b00-825b-acdc17f84ba9/last-word`
+   - Tab 2: `https://home.atlassian.com/o/6d094506-6862-4aa9-8b24-c2d3b63c01d7/agents`, then press **Chat with Last Word** so the chat is open.
+4. In Window S, on `sidkhuntia`, open Confluence → Apps → Last Word. If you see a draft, press **Delete my draft** and confirm, then reload. The first screen must read "Leave nothing only in your head".
+5. On `sidkhuntia`, open the **LWDEMO** space and move any page titled "Handover: Siddhartha Khuntia" to trash, so the new page is not titled "(2)".
+6. **Do not press Map my work yet.** A rehearsal uses up the clean first map, and the graph can briefly error right after pages are deleted.
+7. Screen: 16:9 window (1920x1080 if you can), browser zoom 110 to 125%, Do Not Disturb on, bookmarks bar hidden. Record with QuickTime (File → New Screen Recording) or Cmd+Shift+5, with the microphone on only if you are doing a one-take.
+8. Open the answer bank below on a second screen or on paper.
 
-## Answer bank
+### Answer bank
 
-The questions are written by the model from each page or ticket, so the exact wording changes every run. Read whatever it asks, then answer from this list by topic.
+The questions are written by the model from each page or ticket, so the wording changes every run. Read whatever it asks, then answer from this list by topic.
 
-| If the question is about | Say or type |
+| If the question is about | Type |
 | --- | --- |
 | Billing export runbook, why it runs when it does | Finance closes the books at midnight and the export reads the closed ledger. Run it earlier and it exports half-posted payouts. |
 | Billing export runbook, who to contact | Dana in finance ops. If she is out, the on-call in #payments-oncall can re-run the job by hand from the scheduler. |
 | Payout retry design notes or PAY-1, why the delay | The bank times out for about 30 minutes after a failed batch, so retrying earlier just burns the quota. |
 | PAY-1, where it stands | The retry loop is half done. The branch is payout-retry-v2 and the missing piece is idempotency keys. |
-| Anything else | Press **Skip**. Skipping is honest and fast. |
+| Anything else | Press **Skip**. |
 
-Only answer two or three. The point is the number dropping, not completeness.
+Answer two or three questions only. The point is the number dropping, not completeness. Answering the billing export and the payout retry questions makes sections 6 and 7 match what the agent quotes.
 
-## Script
+---
 
-Spoken text is in quotes. Actions are in plain text. Times are targets.
+## Section 1. The problem (0:00 to 0:20)
 
-### 0:00 to 0:20, the problem (Window S, Confluence home or the Last Word intro)
+**Setup:** none. Start the recording on the Last Word intro screen in Window S.
 
-"When someone leaves a team, most of what they know leaves with them. It lives in pages and tickets nobody else has touched. I built Last Word so the last thing you do before you go is hand that over properly."
+**Actions:**
+1. Hold on the intro screen: "Leave nothing only in your head".
+2. Do not click anything.
 
-### 0:20 to 0:50, map with the Teamwork Graph (Window S, Last Word)
+**Voice-over:**
 
-Press **Map my work**. Wait for the counts.
+> When someone leaves a team, most of what they know leaves with them. [1s]
+> It lives in pages and tickets that nobody else has touched. [2s]
+> So I built Last Word. [1s] The last thing you do before you go, is hand that over properly. [2s]
 
-"Last Word uses the Teamwork Graph to find every page, work item and goal I own, and checks who else has worked on each one." Point at the counts. "These are the items only I have touched. That is the risk." Scroll the table slowly and point at the **Only you** tags. If a yellow note appears, read it as it is. Do not hide it.
+---
 
-### 0:50 to 1:15, questions (Window S)
+## Section 2. Map the work (0:20 to 0:55)
 
-Press **Prepare questions**.
+**Setup:** the draft was deleted in section 0. This is the first map.
 
-"For each risky item, Forge LLM reads the page or ticket and asks what only I could answer." Read one question aloud and point at the item it names. "It names the item, so it is never a generic form."
+**Actions:**
+1. Press **Map my work**. Wait for the counts and the table (about 5 to 15 seconds).
+2. Rest the cursor on the **still only in your head** count.
+3. Scroll the table slowly and rest the cursor on two or three **Only you** tags.
+4. If a yellow note about the Teamwork Graph appears, leave it on screen and read it in the voice-over. Do not retry.
 
-### 1:15 to 1:55, answer in the app (Window S)
+**Voice-over:**
 
-Click the answer box, type the matching answer from the bank, press **Save and next**.
+> I press Map my work. [3s]
+> Last Word asks the Teamwork Graph for every page, work item and goal I own, [1s] and checks who else has worked on each one. [2s]
+> These counts are the risk. [1s] Items that only I have touched. [2s]
+> If it were someone else's work, nobody would know to ask. [2s]
 
-"I answer in plain words." Save a second one. Point at the **still only in your head** number. "Every answer lowers it."
+---
 
-Optional ten seconds: point at the **Answer in Rovo chat instead** button. "I could also answer this by chatting to the agent in Rovo."
+## Section 3. Questions that name the work (0:55 to 1:20)
 
-### 1:55 to 2:25, publish (Window S)
+**Setup:** none.
 
-Scroll to **Publish**. Choose the space **LWDEMO** in the dropdown, pick **Marco Rossi** as successor, leave the note checkbox on, press **Publish handover**.
+**Actions:**
+1. Press **Prepare questions**. Wait for the first question (about 5 to 10 seconds).
+2. Rest the cursor on the item name above the question, then on the question text.
 
-"One click creates the handover page, labels it so it can be found, and leaves a note on each source page I answered about." Open the handover page: answers grouped by item. Then open one source page and show the note at the bottom.
+**Voice-over:**
 
-### 2:25 to 3:00, successor without Rovo (Window M on `sidkhuntia`)
+> Now Prepare questions. [3s]
+> For each risky item, Forge LLM reads the page or the ticket, and asks what only I could answer. [2s]
+> This one is about the billing export. [1s] It names the item, so it's never a generic form. [2s]
 
-Open Last Word, press the **Find a handover** tab, type `payout`, press **Search**.
+(Say the item name the screen actually shows. If it is a different item, replace "the billing export" with that item.)
 
-"Whoever takes over opens the Find a handover tab. They only see handovers they are allowed to open in Confluence. The search shows what I said, not just a link."
+---
 
-Point at the answer.
+## Section 4. Answer in plain words (1:20 to 2:00)
 
-### 3:00 to 3:35, successor in Rovo (Window M on `one-atlas-zlvu`)
+**Setup:** keep the answer bank in view.
 
-Switch to the Rovo chat with Last Word.
+**Actions:**
+1. Click the answer box. Type the matching answer from the answer bank. Press **Save and next**.
+2. Rest the cursor on the **still only in your head** count after it drops.
+3. Answer a second question the same way. Press **Save and next**.
+4. Rest the cursor on the **Answer in Rovo chat instead** button for two seconds. Do not press it.
 
-"Rovo isn't enabled on my own site, so for the agent I switch to a second site where it is." Type: `What did Siddhartha say about payout retries?` Wait for the answer.
+**Voice-over:**
 
-"The agent calls Last Word's search action as Marco, so it can only quote handovers Marco can see, and it links the page."
+> I answer in plain words. [3s] Save and next. [2s]
+> And the count drops. [1s] Every answer lowers it. [2s]
+> Another one. [3s] [1s]
+> I could also do this in a chat, with the agent, by pressing Answer in Rovo chat instead. [2s]
 
-### 3:35 to 3:50, close (any window, back on the handover page)
+---
 
-"Last Word: map what only you know, answer a few specific questions, publish. Nothing goes with you."
+## Section 5. Publish the handover (2:00 to 2:35)
 
-## Not in the script
+**Setup:** the LWDEMO space has no handover page from earlier (done in section 0).
+
+**Actions:**
+1. Scroll to **Publish**. Open the space dropdown and choose **LWDEMO**.
+2. In the successor field, choose **Marco Rossi**. Leave the note checkbox on.
+3. Press **Publish handover**. Wait for the green "Handover published" message.
+4. Open the handover link. Show the answers grouped by item.
+5. Go back, open one source page you answered about (for example **Billing export runbook**) and scroll to the note at the bottom.
+
+**Voice-over:**
+
+> Time to publish. [1s] I choose a space, and name Marco as the successor. [2s]
+> One click. [3s]
+> Last Word creates the handover page, with my answers grouped by item. [3s]
+> It labels the page so it can be found. [1s]
+> And on the source page, it leaves a note pointing back to the handover. [3s]
+
+---
+
+## Section 6. The successor searches in the app (2:35 to 3:05)
+
+**Setup:** Window M, Tab 1 open on `sidkhuntia` Last Word (section 0).
+
+**Actions:**
+1. Switch to Window M, Tab 1. Reload.
+2. Press the **Find a handover** tab.
+3. Type `payout`. Press **Search**.
+4. Rest the cursor on the answer text in the result.
+
+**Voice-over:**
+
+> Now I'm Marco, the person taking over. [2s]
+> In Last Word there's a Find a handover tab. [1s] I search for "payout". [3s]
+> It shows what I said, not just a link. [2s]
+> And Marco only sees handovers he is allowed to open in Confluence. [2s]
+
+---
+
+## Section 7. The successor asks Rovo (3:05 to 3:40)
+
+**Setup:** Window M, Tab 2, the Last Word agent chat open on `one-atlas-zlvu` (section 0). If the chat has old messages, press **New chat with Last Word**.
+
+**Actions:**
+1. Switch to Window M, Tab 2.
+2. Click the message box and type: `What did Siddhartha say about payout retries?` Press Enter.
+3. Wait for the answer (about 8 to 14 seconds). Rest the cursor on the quote and then on the **Source** link.
+4. Optional, if time allows: type `Who do I call when the billing export fails?` and show the answer.
+
+**Voice-over:**
+
+> Rovo isn't enabled on my own site, [1s] so for the agent I switch to a second site, where it is. [2s]
+> I ask the Last Word agent, "What did Siddhartha say about payout retries?" [3s]
+> It searches the published handovers as me, so it can only quote what I can see. [2s]
+> It quotes the answer, and it names the source page. [3s]
+
+---
+
+## Section 8. Close (3:40 to 3:55)
+
+**Setup:** none. Stay on the Rovo answer, or switch back to the handover page.
+
+**Actions:**
+1. Hold on the screen. Stop the recording after the last sentence plus two seconds.
+
+**Voice-over:**
+
+> Last Word. [1s] Map what only you know, answer a few specific questions, and publish. [2s]
+> Nothing goes with you. [2s]
+
+---
+
+## Not in the video
 
 - **MCP.** The Rovo MCP server is declared in the manifest and "Expose tools" is enabled on the install, but nobody has tested it from a real client. Only show it if it works in a rehearsal. Otherwise leave it out and do not claim it.
-- **The interview in Rovo chat.** It works, but on `one-atlas-zlvu` the map is full of sample goals that belong to your account in that demo organization, so the questions would be about unrelated goals. Skip it there. The in-app interview covers the same ground.
+- **The interview in Rovo chat.** It works, but on `one-atlas-zlvu` the map is full of sample goals that belong to your account in that demo organization, so the questions would be about unrelated goals.
 
 ## If something goes wrong on camera
 
-- Yellow gap note about the Teamwork Graph: leave it in and say "the graph was not available for a moment, so Last Word fell back to search and told me". That is the designed behavior.
-- The answer box looks empty after Save and next: that is correct, it cleared for the next question.
-- Publish says the title is taken: it retries with "(2)". Fine to leave.
-- Rovo is slow: wait up to 30 seconds, then cut the pause out when trimming.
-- Stop and restart the recording rather than talking through a long error. Two takes of 3 minutes beat one of 6.
+- **Yellow gap note about the Teamwork Graph:** leave it in and say "the graph wasn't available for a moment, so Last Word fell back to search and told me". That is the designed behavior.
+- **The answer box looks empty after Save and next:** that is correct, it cleared for the next question.
+- **Publish says the title is taken:** it retries with "(2)". Fine to leave.
+- **The agent is slow:** wait up to 30 seconds, then cut the pause when trimming.
+- **Marco cannot see the agent:** record section 7 in Window S instead. The wording of the question stays the same because it names Siddhartha.
+- Stop and restart rather than talking through a long error. Two takes of 3 minutes beat one of 6.
 
 ## After recording
 
-Trim the start and end, export as MP4, upload to YouTube as **Unlisted**, and paste the link into Devpost. Then make `sidkhuntia/last-word` public, in the same sitting, so the link in the submission works.
+Trim the start and end, export as MP4, upload to YouTube as **Unlisted**, and paste the link into Devpost. Then make `sidkhuntia/last-word` public in the same sitting, so the link in the submission works.
