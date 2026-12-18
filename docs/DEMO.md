@@ -4,7 +4,7 @@ The video has eight sections. Each section has its own setup (only if it needs o
 
 ## Already recorded
 
-The screen for every section was recorded with Playwright at 1920x1080 (H.264, no audio, with a visible pointer). The files are in `~/Movies/last-word-demo/`, numbered 01 to 08, plus `last-word-demo-all-sections-silent.mp4` (3:30). Add the voice-over below on top in iMovie or QuickTime. Section 8 is a 12-second hold on the final Rovo answer.
+The screen for every section was recorded with Playwright at 1920x1080 (H.264, no audio, with a visible pointer). The files are in the `last-word-demo` folder, numbered 00 to 09 (00 is the intro card, 09 the outro card), plus `last-word-demo-with-cards-silent.mp4` (3:41) and `last-word-demo-all-sections-silent.mp4` (3:30, no cards). Add the voice-over below on top in iMovie or QuickTime. Section 8 is a 12-second hold on the final Rovo answer.
 
 On `sidkhuntia` the recording used up the demo state: the draft is published and the page "Handover: Siddhartha Khuntia (2026-12-18)" exists in LWDEMO. To record anything live again, press **Delete my draft** and move that page to trash first.
 
@@ -60,6 +60,14 @@ The questions are written by the model from each page or ticket, so the wording 
 | Anything else | Press **Skip**. |
 
 Answer two or three questions only. The point is the number dropping, not completeness. Answering the billing export and the payout retry questions makes sections 6 and 7 match what the agent quotes.
+
+---
+
+## Intro card (4 seconds, before section 1)
+
+**Clip:** `00-intro-card.mp4` (image: `intro-card.png`). White card, "Last Word" in large type, then "Hand over what only you know, before you go." Fades in and out. All the times below start 4 seconds later when you use it.
+
+**Voice-over:** none. Let it sit in silence, or start any music here.
 
 ---
 
@@ -205,6 +213,19 @@ Answer two or three questions only. The point is the number dropping, not comple
 
 > Last Word. [1s] Map what only you know, answer a few specific questions, and publish. [2s]
 > Nothing goes with you. [2s]
+
+---
+
+## Outro card (7 seconds, after section 8)
+
+**Clip:** `09-outro-card.mp4` (image: `outro-card.png`). "Nothing goes with you." with "Map what only you know. Answer a few questions. Publish.", the repo address `github.com/sidkhuntia/last-word` and "Built on Forge with the Teamwork Graph, Rovo and Forge LLM". Start the voice-over as the card fades in.
+
+**Voice-over:**
+
+> Last Word is built on Forge, [1s] with the Teamwork Graph, Rovo, and Forge LLM. [2s]
+> The code is on GitHub. [1s] Thank you for watching. [2s]
+
+The GitHub address only works once you make the repo public, so do that before you submit.
 
 ---
 
