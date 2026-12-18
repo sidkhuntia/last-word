@@ -44,11 +44,11 @@ Fill in all of `.env.seed`, then:
 pnpm seed
 ```
 
-This creates six pages and four work items as the leaver, with a teammate's edits and comments on a few. Create one goal owned by the leaver in Atlassian Home by hand. Wait a few minutes for the graph to catch up before pressing Map my work.
+Use classic API tokens (id.atlassian.com → Security → API tokens → Create API token). A scoped token only covers one product, and the seed needs both Confluence and Jira. This creates six pages and four work items as the leaver, with a teammate's edits and comments on a few. Create one goal owned by the leaver in Atlassian Home by hand. Wait a few minutes for the graph to catch up before pressing Map my work.
 
 ## Rovo MCP
 
-The app exposes one read-only MCP tool, `find_handover_notes`. A site admin enables it under Admin → Apps → Sites → Connected apps. The server address is `https://mcp.atlassian.com/forge/<your app id>`.
+The app exposes one read-only MCP tool, `find_handover_notes`. A site admin opens admin.atlassian.com → the site → Connected apps → Last Word and turns on "Expose tools to MCP-compatible apps". It is per installation, so do it for the production install too. The server address is `https://mcp.atlassian.com/forge/<your app id>`.
 
 ## Privacy
 
