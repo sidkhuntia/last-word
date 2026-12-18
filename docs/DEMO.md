@@ -2,6 +2,12 @@
 
 The video has eight sections. Each section has its own setup (only if it needs one), the actions to perform on screen, and the voice-over with pauses.
 
+## Already recorded
+
+The screen for every section was recorded with Playwright at 1920x1080 (H.264, no audio, with a visible pointer). The files are in `~/Movies/last-word-demo/`, numbered 01 to 08, plus `last-word-demo-all-sections-silent.mp4` (3:30). Add the voice-over below on top in iMovie or QuickTime. Section 8 is a 12-second hold on the final Rovo answer.
+
+On `sidkhuntia` the recording used up the demo state: the draft is published and the page "Handover: Siddhartha Khuntia (2026-12-18)" exists in LWDEMO. To record anything live again, press **Delete my draft** and move that page to trash first.
+
 Two ways to record, pick one:
 
 - **One take.** Screen recording with your microphone on. Read the voice-over while you click.
@@ -134,7 +140,7 @@ Answer two or three questions only. The point is the number dropping, not comple
 **Setup:** the LWDEMO space has no handover page from earlier (done in section 0).
 
 **Actions:**
-1. Scroll to **Publish**. Open the space dropdown and choose **LWDEMO**.
+1. Scroll to **Publish**. Open the space dropdown and choose **Last Word demo (LWDEMO)**.
 2. In the successor field, choose **Marco Rossi**. Leave the note checkbox on.
 3. Press **Publish handover**. Wait for the green "Handover published" message.
 4. Open the handover link. Show the answers grouped by item.
@@ -157,13 +163,13 @@ Answer two or three questions only. The point is the number dropping, not comple
 **Actions:**
 1. Switch to Window M, Tab 1. Reload.
 2. Press the **Find a handover** tab.
-3. Type `payout`. Press **Search**.
+3. Type `billing export`. Press **Search**.
 4. Rest the cursor on the answer text in the result.
 
 **Voice-over:**
 
 > Now I'm Marco, the person taking over. [2s]
-> In Last Word there's a Find a handover tab. [1s] I search for "payout". [3s]
+> In Last Word there's a Find a handover tab. [1s] I search for "billing export". [3s]
 > It shows what I said, not just a link. [2s]
 > And Marco only sees handovers he is allowed to open in Confluence. [2s]
 
