@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
-import ForgeReconciler, { Button, ButtonGroup, Heading, SectionMessage, Spinner, Stack, Text } from '@forge/react';
+import ForgeReconciler, { Box, Button, ButtonGroup, Heading, SectionMessage, Spinner, Stack, Tab, TabList, TabPanel, Tabs, Text } from '@forge/react';
 import type { HandoverView } from '../../handover/service';
 import { coveredItemIds, itemsToPrepare } from '../../handover/progress';
 import { DiscardModal } from './DiscardModal';
+import { FindHandover } from './FindHandover';
 import { useAction, useResolver } from './hooks';
 import { Interview } from './Interview';
 import { ItemList } from './ItemList';
@@ -24,7 +25,7 @@ const Intro = ({ onMap, busy, error }: { onMap: () => void; busy: boolean; error
   </Stack>
 );
 
-const App = () => {
+const MyHandover = () => {
   const state = useResolver<HandoverView>('getHandover');
   const map = useAction<HandoverView>('mapWork', state.setData);
   const prepare = useAction<HandoverView>('prepareQuestions', state.setData);
@@ -120,6 +121,25 @@ const App = () => {
     </Stack>
   );
 };
+
+const App = () => (
+  <Tabs id="last-word-tabs">
+    <TabList>
+      <Tab>My handover</Tab>
+      <Tab>Find a handover</Tab>
+    </TabList>
+    <TabPanel>
+      <Box paddingBlockStart="space.300">
+        <MyHandover />
+      </Box>
+    </TabPanel>
+    <TabPanel>
+      <Box paddingBlockStart="space.300">
+        <FindHandover />
+      </Box>
+    </TabPanel>
+  </Tabs>
+);
 
 ForgeReconciler.render(
   <React.StrictMode>

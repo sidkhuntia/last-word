@@ -18,7 +18,7 @@ Every team has lost a runbook, a reason or a contact when someone left. Handover
 - Writes one or two specific questions per risky item with Forge LLM, from the item's own text.
 - Interviews the leaver in the app or in Rovo chat, and shows "still only in your head" dropping as they answer.
 - Publishes a handover page and leaves a note on each source page and work item.
-- Lets successors ask the Last Word agent, or any MCP client, what the leaver said.
+- Lets successors ask the Last Word agent in Rovo, search from a "Find a handover" tab inside the app (no Rovo needed), or use any MCP client, to get what the leaver said.
 
 ## How we built it
 Forge (UI Kit, resolvers, KVS, Forge LLM), Rovo agent with three actions, a Rovo MCP tool, Teamwork Graph curated queries (`atlassianUserContent`, `confluencePageContributors`, `atlassianUserAssignedJiraWorkItems`, `jiraWorkItemComments`, `atlassianUserGoalsAndProjects`) with a Confluence and Jira REST fallback. Everything runs as the user.

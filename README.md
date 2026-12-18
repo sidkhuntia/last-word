@@ -2,7 +2,7 @@
 
 Capture what only you know before you leave, and find it after.
 
-Last Word maps the pages, open work and goals you own with the Teamwork Graph, marks the ones nobody else has worked on, interviews you about them (in the app or in Rovo chat), and publishes a handover page in Confluence with a note on every page and work item you answered about. Whoever takes over can ask the Last Word agent, or any MCP client, what you said.
+Last Word maps the pages, open work and goals you own with the Teamwork Graph, marks the ones nobody else has worked on, interviews you about them (in the app or in Rovo chat), and publishes a handover page in Confluence with a note on every page and work item you answered about. Whoever takes over can ask the Last Word agent in Rovo, use the **Find a handover** tab in the app (it works on sites without Rovo), or use any MCP client.
 
 Built on Forge for Codegeist 2026. See `PROMPT.md` for the full design and the build plan.
 

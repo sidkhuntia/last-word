@@ -1,6 +1,7 @@
 import Resolver from '@forge/resolver';
 import { listSpaces } from '../clients/confluence';
 import { answerQuestions, discard, getHandover, mapWork, prepareQuestions, publish } from '../handover/service';
+import { findHandoverNotes } from '../handover/search';
 import { LastWordError, fail, ok, type Result } from '../shared/errors';
 import { log } from '../shared/log';
 
@@ -63,5 +64,11 @@ resolver.define(
   }),
 );
 resolver.define('discard', safe((me) => discard(me)));
+// The successor's side: the same search the Rovo action runs, for sites where Rovo is not available. It runs as the
+// person asking, so it only finds handover pages they can open.
+resolver.define(
+  'findHandovers',
+  safe((_me, payload: { query?: unknown }) => findHandoverNotes(text(payload.query)?.trim() ?? '')),
+);
 
 export const handler = resolver.getDefinitions();
